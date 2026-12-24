@@ -25,16 +25,16 @@ const MOOD_PAGES = [
 const LAST_MOOD_PAGE = MOOD_PAGES.length - 1;
 
 const EVENT = {
-  date: "20 OCTOBER 2026",
-  dateDay: "20",
-  dateMonth: "OCTOBER",
-  dateYear: "2026",
+  date: "7 JANUARY 2027",
+  dateDay: "7",
+  dateMonth: "JANUARY",
+  dateYear: "2027",
   time: "7:00 PM",
-  venue: "THE GARDEN PAVILION",
-  city: "ISLAMABAD",
-  mapUrl: "#",
-  instagramUrl: "#",
-  whatsappUrl: "#",
+  venue: "ROYAL LOUNGE MARRIAGE LAWN",
+  city: "KARACHI",
+  mapUrl: "https://www.google.com/maps/place/Royal+Lounge%DB%94+%D8%B1%D8%A7%D8%A6%D9%84+%D9%84%D8%A7%D8%A4%D9%86%D8%AC%E2%80%AD/@24.8825726,66.8931609,12z/data=!4m22!1m15!4m14!1m6!1m2!1s0x3eb33e5af6422b2b:0x747747cec021d241!2zUm95YWwgTG91bmdl25Qg2LHYp9im2YQg2YTYp9ik2YbYrCwgVjJNUCsyV0csIEJ1c2luZXNzIFJlY29yZGVyIFJkLCBKaXdhbmkgQXBhcnRtZW50cywgS2FyYWNoaSwgUGFraXN0YW4!2m2!1d67.0373574!2d24.8825716!1m6!1m2!1s0x3eb33e5af6422b2b:0x747747cec021d241!2zUm95YWwgTG91bmdl25Qg2LHYp9im2YQg2YTYp9ik2YbYrCwgVjJNUCsyV0csIEJ1c2luZXNzIFJlY29yZGVyIFJkLCBKaXdhbmkgQXBhcnRtZW50cywgS2FyYWNoaSwgUGFraXN0YW4!2m2!1d67.0373574!2d24.8825716!3m5!1s0x3eb33e5af6422b2b:0x747747cec021d241!8m2!3d24.8825589!4d67.0373377!16s%2Fg%2F11gf5qrr8t?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+  instagramUrl: "https://www.instagram.com/digital_invites_bymili/",
+  whatsappUrl: "https://api.whatsapp.com/message/N24AWOP5IQURG1?autoload=1&app_absent=0",
 };
 
 const petals = Array.from({ length: 14 }, (_, index) => index);
@@ -360,9 +360,9 @@ export default function App() {
       <section className="story-scene finale-scene" data-reveal>
         <div className="scene-background"><img src={twilightImage} alt="A glowing marigold pavilion ready for a night of Nikkah and Dholki" width={1280} height={1536} loading="lazy" /></div>
         <div className="detail-copy finale-copy">
-          <h2>AYESHA <i>&</i> MUHEED</h2><p className="eyebrow">NIKKAH & DHOLKI</p><p className="final-date">20 OCTOBER 2026 · 7:00 PM</p>
+          <h2>AYESHA <i>&</i> MUHEED</h2><p className="eyebrow">NIKKAH & DHOLKI</p><p className="final-date">7 JANUARY 2027 · 7:00 PM</p>
           <p className="script-line">We can't wait to celebrate with you!</p><p>With love, Ayesha & Muheed.</p>
-          <div className="socials"><span>LET'S STAY CONNECTED</span><div>
+          <div className="socials"><span>♡ INVITE CREDITS ♡</span><div>
             <a href={EVENT.instagramUrl} onClick={(event) => EVENT.instagramUrl === "#" && event.preventDefault()} aria-label="Instagram"><Instagram /> INSTAGRAM</a>
             <a href={EVENT.whatsappUrl} onClick={(event) => EVENT.whatsappUrl === "#" && event.preventDefault()} aria-label="WhatsApp"><MessageCircle /> WHATSAPP</a>
           </div></div>
