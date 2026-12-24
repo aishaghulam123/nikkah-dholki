@@ -328,7 +328,7 @@ export default function App() {
           <p className="eyebrow">WHERE WE’LL CELEBRATE</p>
           <h2>{EVENT.venue}</h2>
           <p className="city">{EVENT.city}</p>
-          <a data-cursor="VIEW" className="venue-button" href={EVENT.mapUrl} onClick={(event) => EVENT.mapUrl === "#" && event.preventDefault()} aria-label="Find the venue on a map">
+          <a data-cursor="VIEW" className="venue-button" target="_blank" rel="noopener noreferrer" href={EVENT.mapUrl} onClick={(event) => EVENT.mapUrl === "#" && event.preventDefault()} aria-label="Find the venue on a map">
             <MapPin aria-hidden="true" /> FIND THE VENUE
           </a>
         </div>
@@ -363,8 +363,8 @@ export default function App() {
           <h2>AYESHA <i>&</i> MUHEED</h2><p className="eyebrow">NIKKAH & DHOLKI</p><p className="final-date">7 JANUARY 2027 · 7:00 PM</p>
           <p className="script-line">We can't wait to celebrate with you!</p><p>With love, Ayesha & Muheed.</p>
           <div className="socials"><span>♡ INVITE CREDITS ♡</span><div>
-            <a href={EVENT.instagramUrl} onClick={(event) => EVENT.instagramUrl === "#" && event.preventDefault()} aria-label="Instagram"><Instagram /> INSTAGRAM</a>
-            <a href={EVENT.whatsappUrl} onClick={(event) => EVENT.whatsappUrl === "#" && event.preventDefault()} aria-label="WhatsApp"><MessageCircle /> WHATSAPP</a>
+            <a href={EVENT.instagramUrl} target="_blank" rel="noopener noreferrer" onClick={(event) => EVENT.instagramUrl === "#" && event.preventDefault()} aria-label="Instagram"><Instagram /> INSTAGRAM</a>
+            <a href={EVENT.whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={(event) => EVENT.whatsappUrl === "#" && event.preventDefault()} aria-label="WhatsApp"><MessageCircle /> WHATSAPP</a>
           </div></div>
         </div>
       </section>
