@@ -314,7 +314,7 @@ export default function App() {
           <h2>{EVENT.time}</h2>
           <span className="time-divider" aria-hidden="true" />
           <div className="two-part" aria-label="Order of the evening">
-            <div><b>7:00 PM</b><span>The Nikkah</span></div>
+            <div><b>8:00 PM</b><span>The Nikkah</span></div>
             <i aria-hidden="true">✦</i>
             <div><b>After the Nikkah</b><span>The Dholki</span></div>
           </div>
