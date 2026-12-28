@@ -360,7 +360,7 @@ export default function App() {
       <section className="story-scene finale-scene" data-reveal>
         <div className="scene-background"><img src={twilightImage} alt="A glowing marigold pavilion ready for a night of Nikkah and Dholki" width={1280} height={1536} loading="lazy" /></div>
         <div className="detail-copy finale-copy">
-          <h2>AYESHA <i>&</i> MUHEED</h2><p className="eyebrow">NIKKAH & DHOLKI</p><p className="final-date">7 JANUARY 2027 · 7:00 PM</p>
+          <h2>AYESHA <i>&</i> MUHEED</h2><p className="eyebrow">NIKKAH & DHOLKI</p><p className="final-date">7 JANUARY 2027 · 8:00 PM</p>
           <p className="script-line">We can't wait to celebrate with you!</p><p>With love, Ayesha & Muheed.</p>
           <div className="socials"><span>♡ INVITE CREDITS ♡</span><div>
             <a href={EVENT.instagramUrl} target="_blank" rel="noopener noreferrer" onClick={(event) => EVENT.instagramUrl === "#" && event.preventDefault()} aria-label="Instagram"><Instagram /> INSTAGRAM</a>
